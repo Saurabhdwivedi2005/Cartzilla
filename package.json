@@ -1,0 +1,11 @@
+{
+  "name": "cartzilla-mern-platform",
+  "version": "1.0.0",
+  "description": "Full-Stack MERN E-Commerce Platform — Cartzilla",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client"
+  }
+}
